@@ -1,2 +1,0 @@
-# Playwright-POC
-CIP GOAL
