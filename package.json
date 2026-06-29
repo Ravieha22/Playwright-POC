@@ -1,0 +1,31 @@
+{
+  "name": "playwright-automation-vs-code",
+  "version": "1.0.0",
+  "description": "Playwright Automation Framework using TypeScript and POM",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "headed": "playwright test --headed",
+    "debug": "playwright test --debug",
+    "ui": "playwright test --ui",
+    "chrome": "playwright test --project=chromium",
+    "firefox": "playwright test --project=firefox",
+    "webkit": "playwright test --project=webkit",
+    "report": "playwright show-report"
+  },
+  "keywords": [
+    "playwright",
+    "typescript",
+    "automation",
+    "testing"
+  ],
+  "author": "Ravieha Haleem",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.56.1",
+    "@types/node": "^24.10.0"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.2"
+  }
+}
