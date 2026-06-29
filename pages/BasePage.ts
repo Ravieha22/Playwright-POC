@@ -8,7 +8,7 @@ export class BasePage {
         this.page = page;
     }
 
-    async navigate(path: string = '/') {
+    async navigate(path: string = '/index.html') {
         await this.page.goto(path);
     }
 

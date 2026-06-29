@@ -11,7 +11,7 @@ test.describe('Login Module - Invalid Scenarios', () => {
 
         await loginPage.navigateToHomePage();
 
-        const dialogPromise = page.waitForEvent('dialog');
+        const dialogPromise = page.waitForEvent('dialog', { timeout: 10000 });
         await loginPage.login(
             loginData.invalidUser.username,
             loginData.invalidUser.password

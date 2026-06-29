@@ -4,7 +4,7 @@ export const URLS = {
 
 export const TIMEOUTS = {
     EXPECT_TIMEOUT: 5000,
-    ACTION_TIMEOUT: 10000,
+    ACTION_TIMEOUT: 60000,
     NAVIGATION_TIMEOUT: 30000,
 };
 

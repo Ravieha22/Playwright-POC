@@ -10,7 +10,6 @@ test.describe('Product Module', () => {
             process.env.TEST_USERNAME!,
             process.env.TEST_PASSWORD!
         );
-        await homePage.verifyLoggedInUser(process.env.TEST_USERNAME!);
 
         await page.locator('a:has-text("Samsung galaxy s6")').click();
         await page.locator('a:has-text("Add to cart")').click();

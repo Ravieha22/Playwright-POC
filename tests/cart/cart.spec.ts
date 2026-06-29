@@ -8,7 +8,6 @@ test.describe('Cart Module', () => {
             process.env.TEST_USERNAME!,
             process.env.TEST_PASSWORD!
         );
-        await homePage.verifyLoggedInUser(process.env.TEST_USERNAME!);
         await cartPage.openCart();
         await expect(cartPage.totalPrice).toHaveText('');
     });

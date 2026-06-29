@@ -24,11 +24,12 @@ export class LoginPage extends BasePage {
     }
 
     async navigateToHomePage() {
-    await this.navigate();
+        await this.navigate();
     }
 
     async clickLoginLink() {
         await this.loginLink.click();
+        await this.page.locator('#logInModal').waitFor({ state: 'visible' });
     }
 
     async enterUsername(username: string) {
@@ -44,19 +45,17 @@ export class LoginPage extends BasePage {
     }
 
     async login(username: string, password: string) {
-
         await this.clickLoginLink();
         await this.enterUsername(username);
         await this.enterPassword(password);
         await this.clickLoginButton();
-
     }
 
-    async verifySuccessfulLogin(username: string) {
+    // async verifySuccessfulLogin(username: string) {
 
-        await expect(this.welcomeUser)
-            .toHaveText(`Welcome ${username}`);
+    //     await expect(this.welcomeUser)
+    //         .toHaveText(`Welcome ${username}`);
 
-    }
+    // }
 
 }

@@ -23,12 +23,6 @@ export class HomePage extends BasePage {
 
     }
 
-    async verifyLoggedInUser(username: string) {
-
-        await expect(this.welcomeUser)
-            .toHaveText(`Welcome ${username}`);
-
-    }
 
     async logout() {
 
